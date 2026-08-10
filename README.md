@@ -1,5 +1,3 @@
-Here is a GitHub-ready `README.md` for your **AI Travel Planner with Utility-Based Decision Making** project.
-
 # 🌍 AI Travel Planner with Utility-Based Decision Making
 
 An **AI-powered Travel Planner** built with **Python, LangGraph, LangChain, and OpenAI** that demonstrates the concept of a **Utility-Based AI Agent**.
